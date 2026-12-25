@@ -619,6 +619,23 @@ describe('bind', function () {
       assert.equal(rrs.length, 7)
     })
 
+    it('ignores a comment after the $INCLUDE filename', async () => {
+      const file = './test/fixtures/bind/example.net'
+      const str = await bind.includeIncludes('$INCLUDE included ; the hosts', { file })
+      assert.match(str, /ns\.somewhere\.example\.com\./)
+    })
+
+    it('reads a $INCLUDE line of many semicolons in linear time', async () => {
+      const started = Date.now()
+      await assert.rejects(
+        bind.includeIncludes(`$INCLUDE ${';'.repeat(200000)}\r`, {
+          file: './test/fixtures/bind/example.net',
+        }),
+        /\$INCLUDE missing filename/,
+      )
+      assert.ok(Date.now() - started < 1000)
+    })
+
     it('throws on $INCLUDE without ctx.file', async () => {
       await assert.rejects(
         bind.parseZoneFile('$INCLUDE non-existent.txt\n$TTL 3600\nexample.com. IN A 1.2.3.4\n'),
