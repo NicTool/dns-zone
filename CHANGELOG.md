@@ -2,6 +2,12 @@
 
 ### Unreleased
 
+### [1.4.1] - 2026-12-25
+
+#### Fixed
+
+- cut a $INCLUDE comment at its first semicolon (#36)
+
 - fix(bind): a $INCLUDE line of many semicolons no longer stalls the parser #36
 
 ### [1.4.0] - 2026-10-13
@@ -270,3 +276,4 @@
 [1.2.4]: https://github.com/NicTool/dns-zone/releases/tag/v1.2.4
 [1.3.0]: https://github.com/NicTool/dns-zone/releases/tag/v1.3.0
 [1.4.0]: https://github.com/NicTool/dns-zone/releases/tag/v1.4.0
+[1.4.1]: https://github.com/NicTool/dns-zone/releases/tag/v1.4.1
