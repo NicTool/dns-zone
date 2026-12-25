@@ -4,10 +4,6 @@
 
 ### [1.4.1] - 2026-12-25
 
-#### Fixed
-
-- cut a $INCLUDE comment at its first semicolon (#36)
-
 - fix(bind): a $INCLUDE line of many semicolons no longer stalls the parser #36
 
 ### [1.4.0] - 2026-10-13
