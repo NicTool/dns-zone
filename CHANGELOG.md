@@ -2,7 +2,7 @@
 
 ### Unreleased
 
-- fix(bind): a $INCLUDE line of many semicolons no longer stalls the parser
+- fix(bind): a $INCLUDE line of many semicolons no longer stalls the parser #36
 
 ### [1.4.0] - 2026-10-13
 
