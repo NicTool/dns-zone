@@ -2,6 +2,8 @@
 
 ### Unreleased
 
+- fix(bind): a $INCLUDE line of many semicolons no longer stalls the parser
+
 ### [1.4.0] - 2026-10-13
 
 - dep(dns-rr): updated to 2.0.0
